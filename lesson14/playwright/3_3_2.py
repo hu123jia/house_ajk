@@ -7,11 +7,11 @@ async def main():
         context = await browser.new_context()
         page = await context.new_page()
 
-        await page.goto("https://bilibili.com")
-        await page.click('xpath=//*[@id="i_cecream"]/div[2]/div[1]/div[1]/ul[2]/li[1]')
-        await page.fill('xpath=/html/body/div[4]/div/div[4]/div[2]/form/div[1]/input','account')
-        await page.fill('xpath=/html/body/div[4]/div/div[4]/div[2]/form/div[3]/input','password')
-        await page.click('xpath=/html/body/div[4]/div/div[4]/div[3]/div[2]/div[3]')
+        # await page.goto("https://bilibili.com")
+        # await page.click('xpath=//*[@id="i_cecream"]/div[2]/div[1]/div[1]/ul[2]/li[1]')
+        # await page.fill('xpath=/html/body/div[4]/div/div[4]/div[2]/form/div[1]/input','account')
+        # await page.fill('xpath=/html/body/div[4]/div/div[4]/div[2]/form/div[3]/input','password')
+        # await page.click('xpath=/html/body/div[4]/div/div[4]/div[3]/div[2]/div[3]')
 
         # await page.uncheck('xpath=//*[@id="select_all"]')
         await asyncio.sleep(3)
